@@ -224,8 +224,8 @@ Data → Connect your AI** and add the link the app gives you to your AI app.
 
 We keep your data for as long as you have an account.
 
-You can delete your account at any time in **Settings → Danger zone → Delete
-account**. This permanently deletes your account, profile, workouts, routines,
+You can delete your account at any time in **Settings → Delete account
+(at the bottom, below Sign out)**. This permanently deletes your account, profile, workouts, routines,
 photos, follows, kudos, comments, push tokens, blocks, and the reports you filed
 about other users from our servers, and removes the local copy from the device
 you delete from. Any other device you are signed in on is signed out, but the

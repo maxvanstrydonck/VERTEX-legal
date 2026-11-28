@@ -265,8 +265,8 @@ l'application à votre application d'IA.
 
 Nous conservons vos données tant que vous avez un compte.
 
-Vous pouvez supprimer votre compte à tout moment dans **Réglages → Zone dangereuse →
-Supprimer le compte**. Cette action supprime définitivement de nos serveurs votre
+Vous pouvez supprimer votre compte à tout moment dans **Réglages → Supprimer le compte
+(tout en bas, sous Se déconnecter)**. Cette action supprime définitivement de nos serveurs votre
 compte, votre profil, vos séances, vos routines, vos photos, vos abonnements, vos
 kudos, vos commentaires, vos jetons push, vos blocages et les signalements que vous
 avez effectués au sujet d'autres utilisateurs, et efface la copie locale de

@@ -21,5 +21,5 @@ prohibited terms. Reports are aimed to be reviewed and acted on within 24 hours.
 
 ## Delete your account
 
-In the app: **Settings → Danger zone → Delete account**. This permanently
+In the app: **Settings → Delete account (at the bottom, below Sign out)**. This permanently
 deletes your account, profile, workouts, and photos from our servers.

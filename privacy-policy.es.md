@@ -249,8 +249,8 @@ te da la app.
 
 Conservamos tus datos mientras tengas una cuenta.
 
-Puedes eliminar tu cuenta en cualquier momento en **Ajustes → Zona de peligro →
-Eliminar cuenta**. Esto elimina de forma permanente de nuestros servidores tu
+Puedes eliminar tu cuenta en cualquier momento en **Ajustes → Eliminar cuenta
+(al final, debajo de Cerrar sesión)**. Esto elimina de forma permanente de nuestros servidores tu
 cuenta, tu perfil, tus entrenamientos, tus rutinas, tus fotos, a quién sigues, tus
 kudos, tus comentarios, tus tokens push, tus bloqueos y las denuncias que
 presentaste sobre otros usuarios, y borra la copia local del dispositivo desde el

@@ -247,8 +247,8 @@ je AI-app toevoegt.
 
 We bewaren je gegevens zolang je een account hebt.
 
-Je kunt je account op elk moment verwijderen via **Instellingen → Gevarenzone →
-Account verwijderen**. Daarmee worden je account, profiel, workouts, routines,
+Je kunt je account op elk moment verwijderen via **Instellingen → Account verwijderen
+(onderaan, onder Uitloggen)**. Daarmee worden je account, profiel, workouts, routines,
 foto's, volgrelaties, kudos, reacties, pushtokens, blokkeringen en de meldingen die
 je over andere gebruikers hebt ingediend definitief van onze servers verwijderd,
 en wordt de lokale kopie verwijderd van het toestel waarop je je account
