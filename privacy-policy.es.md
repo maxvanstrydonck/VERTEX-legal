@@ -1,6 +1,6 @@
 # Política de privacidad de VERTEX
 
-_Última actualización: 15 de noviembre de 2026_
+_Última actualización: 28 de noviembre de 2026_
 
 VERTEX ("la app") es una app para registrar entrenamientos con un feed social,
 gestionada por Max Vanstry (contacto: support@vertexstrengthlab.com). Esta política
@@ -187,6 +187,9 @@ nuestro nombre y solo para la finalidad descrita:
   notificaciones de Apple y Google, y distribuye las actualizaciones de la app. Una
   notificación incluye su mensaje, por ejemplo el nombre del atleta que empezó a
   seguirte.
+- **Vercel** (vercel.com): sirve las páginas de la app web en
+  app.vertexstrengthlab.com. Como cualquier alojamiento web, guarda registros
+  técnicos de las solicitudes, incluidas las direcciones IP.
 - **Apple y Google**: inician tu sesión si eliges Iniciar sesión con Apple o con
   Google, y entregan las notificaciones a tu dispositivo. Cuando eliminas una cuenta
   que inicia sesión con Apple, pedimos a Apple que revoque el acceso de la app a tu
@@ -201,6 +204,34 @@ nuestro nombre y solo para la finalidad descrita:
   buscador de gimnasios. Tu dispositivo los solicita directamente, lo que comparte tu
   dirección IP y la zona del mapa que aparece en pantalla con los servidores de
   mosaicos de OpenStreetMap. Tu ubicación en sí no se envía.
+
+## Usar VERTEX en un navegador web
+
+VERTEX también funciona en un navegador web, en app.vertexstrengthlab.com.
+Es la misma app y la misma cuenta: inicias sesión con tu correo y tu
+contraseña, o con Google, y los datos descritos en esta política se recogen,
+usan y comparten de la misma forma. Iniciar sesión con Apple no está
+disponible en el navegador; las cuentas creadas con Apple siguen usando la
+app de iPhone.
+
+- **Lo que guarda tu navegador**: la copia de tus datos que la app guarda en
+  un teléfono se guarda en su lugar en el almacenamiento local de tu
+  navegador para app.vertexstrengthlab.com, junto con tus preferencias de
+  idioma y apariencia. No son cookies, y no las usamos para rastrearte. **Al
+  cerrar sesión, tus datos se eliminan de ese navegador**, y también al
+  eliminar tu cuenta desde él. En un ordenador que usan otras personas,
+  cierra sesión cuando termines.
+- **El botón de inicio de sesión de Google**: la página de bienvenida y las
+  de inicio de sesión y registro cargan el script de inicio de sesión de
+  Google desde accounts.google.com para mostrar el botón Continuar con
+  Google. Al cargarlo se comparten tu dirección IP y datos de tu navegador
+  con Google, que también puede leer sus propias cookies en tu navegador,
+  uses o no el botón. Si continúas con Google, Google nos envía los datos
+  indicados en "Iniciar sesión con Google".
+- **Alojamiento**: las páginas de la app web las sirve Vercel (consulta
+  "Quién más trata tus datos").
+- **No en el navegador**: las notificaciones y los widgets son solo para el
+  teléfono, y la app web no usa cookies de análisis ni de publicidad.
 
 ## Conectar tu propia app de IA
 

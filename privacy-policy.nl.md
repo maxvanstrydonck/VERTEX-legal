@@ -1,6 +1,6 @@
 # VERTEX Privacybeleid
 
-_Laatst bijgewerkt: 15 november 2026_
+_Laatst bijgewerkt: 28 november 2026_
 
 VERTEX ("de app") is een app om je trainingen bij te houden, met een sociale feed.
 De app wordt beheerd door Max Vanstry (contact: support@vertexstrengthlab.com). Dit
@@ -185,6 +185,9 @@ gegevens in onze opdracht en alleen voor het beschreven doel:
 - **Expo** (expo.dev): bezorgt pushmeldingen bij de meldingsdiensten van Apple en
   Google, en levert updates van de app. Een melding bevat de boodschap, bijvoorbeeld
   de naam van de atleet die jou is gaan volgen.
+- **Vercel** (vercel.com): levert de pagina's van de webapp op
+  app.vertexstrengthlab.com. Zoals elke webhost bewaart Vercel technische logs van
+  verzoeken, met IP-adressen.
 - **Apple en Google**: laten je inloggen als je kiest voor Log in met Apple of
   Google, en bezorgen meldingen op je toestel. Als je een account verwijdert dat
   inlogt met Apple, vragen we Apple om de toegang van de app tot je Apple-account in
@@ -199,6 +202,34 @@ gegevens in onze opdracht en alleen voor het beschreven doel:
   toestel vraagt ze rechtstreeks op, waardoor je IP-adres en het kaartgebied op je
   scherm worden gedeeld met de tegelservers van OpenStreetMap. Je locatie zelf wordt
   niet verstuurd.
+
+## VERTEX in een webbrowser gebruiken
+
+VERTEX werkt ook in een webbrowser, op app.vertexstrengthlab.com. Het is
+dezelfde app met hetzelfde account: je logt in met je e-mailadres en
+wachtwoord, of met Google, en de gegevens die in dit beleid staan worden op
+dezelfde manier verzameld, gebruikt en gedeeld. Log in met Apple is er niet
+in de browser; accounts die met Apple zijn aangemaakt, blijven de iPhone-app
+gebruiken.
+
+- **Wat je browser bewaart**: de kopie van je gegevens die de app op een
+  telefoon bewaart, staat in plaats daarvan in de lokale opslag van je
+  browser voor app.vertexstrengthlab.com, samen met je keuzes voor taal en
+  weergave. Dit zijn geen cookies, en we gebruiken ze niet om je te volgen.
+  **Als je uitlogt, worden je gegevens uit die browser verwijderd**, en ook
+  als je daar je account verwijdert. Log op een computer die anderen ook
+  gebruiken uit als je klaar bent.
+- **De inlogknop van Google**: de welkomstpagina en de pagina's om in te
+  loggen en een account aan te maken laden het inlogscript van Google van
+  accounts.google.com, om de knop Doorgaan met Google te tonen. Daarbij
+  worden je IP-adres en gegevens over je browser met Google gedeeld, en
+  Google kan ook zijn eigen cookies in je browser lezen, of je de knop nu
+  gebruikt of niet. Als je doorgaat met Google, stuurt Google ons de
+  gegevens die onder "Inloggen met Google" staan.
+- **Hosting**: de pagina's van de webapp worden geleverd door Vercel (zie
+  "Wie je gegevens nog meer verwerkt").
+- **Niet in de browser**: meldingen en widgets zijn er alleen op de
+  telefoon, en de webapp gebruikt geen analyse- of advertentiecookies.
 
 ## Je eigen AI-app koppelen
 

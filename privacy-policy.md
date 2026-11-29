@@ -1,6 +1,6 @@
 # VERTEX Privacy Policy
 
-_Last updated: November 15, 2026_
+_Last updated: November 28, 2026_
 
 VERTEX ("the app") is a workout tracker with a social feed, operated by Max Vanstry
 (contact: support@vertexstrengthlab.com). This policy explains what data the app handles,
@@ -168,6 +168,9 @@ behalf and only for the purpose described:
 - **Expo** (expo.dev): delivers push notifications to Apple's and Google's
   notification services, and delivers app updates. A notification carries its
   message, for example the name of the athlete who followed you.
+- **Vercel** (vercel.com): serves the pages of the web app at
+  app.vertexstrengthlab.com. Like any web host, it keeps technical logs of
+  requests, including IP addresses.
 - **Apple and Google**: sign you in if you choose Sign in with Apple or Google,
   and deliver notifications to your device. When you delete an account that
   signs in with Apple, we ask Apple to revoke the app's access to your Apple
@@ -181,6 +184,32 @@ behalf and only for the purpose described:
   Your device requests them directly, which shares your IP address and the map
   area on screen with OpenStreetMap's tile servers. Your location itself is not
   sent.
+
+## Using VERTEX in a web browser
+
+VERTEX also runs in a web browser at app.vertexstrengthlab.com. It is the
+same app and the same account: you sign in with your email and password, or
+with Google, and the data described in this policy is collected, used and
+shared in the same way. Sign in with Apple is not offered in the browser;
+accounts made with Apple keep using the iPhone app.
+
+- **What your browser keeps**: the copy of your data that the app keeps on a
+  phone is kept instead in your browser's local storage for
+  app.vertexstrengthlab.com, together with your language and appearance
+  choices. These are not cookies, and we do not use them to track you.
+  **Signing out removes your data from that browser**, and so does deleting
+  your account there. On a computer other people use, sign out when you are
+  done.
+- **Google's sign-in button**: the welcome, sign-in and sign-up pages load
+  Google's sign-in script from accounts.google.com to show the Continue with
+  Google button. Loading it shares your IP address and browser details with
+  Google, which may also read its own cookies in your browser, whether or not
+  you use the button. If you continue with Google, Google sends us the data
+  listed under "Sign in with Google".
+- **Hosting**: the web app's pages are served by Vercel (see "Who else
+  processes your data").
+- **Not in the browser**: notifications and widgets are phone-only, and the
+  web app uses no analytics or advertising cookies.
 
 ## Connecting your own AI app
 

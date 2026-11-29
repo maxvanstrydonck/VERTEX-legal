@@ -1,6 +1,6 @@
 # Politique de confidentialité de VERTEX
 
-_Dernière mise à jour : 15 novembre 2026_
+_Dernière mise à jour : 28 novembre 2026_
 
 VERTEX (« l'application ») est une application de suivi d'entraînement dotée d'un
 fil social, exploitée par Max Vanstry (contact : support@vertexstrengthlab.com). La
@@ -200,6 +200,9 @@ traitent vos données pour notre compte et uniquement pour la finalité décrite
   notification d'Apple et de Google, et distribue les mises à jour de
   l'application. Une notification contient son message, par exemple le nom de
   l'athlète qui s'est abonné à vous.
+- **Vercel** (vercel.com) : sert les pages de l'application web sur
+  app.vertexstrengthlab.com. Comme tout hébergeur web, il conserve des journaux
+  techniques des requêtes, y compris les adresses IP.
 - **Apple et Google** : vous connectent si vous choisissez Se connecter avec Apple
   ou avec Google, et acheminent les notifications vers votre appareil. Lorsque vous
   supprimez un compte qui se connecte avec Apple, nous demandons à Apple de révoquer
@@ -214,6 +217,37 @@ traitent vos données pour notre compte et uniquement pour la finalité décrite
   recherche de salles. Votre appareil les demande directement, ce qui communique
   votre adresse IP et la zone de carte affichée aux serveurs de tuiles
   d'OpenStreetMap. Votre position elle-même n'est pas envoyée.
+
+## Utiliser VERTEX dans un navigateur web
+
+VERTEX fonctionne aussi dans un navigateur web, à l'adresse
+app.vertexstrengthlab.com. C'est la même application et le même compte :
+vous vous connectez avec votre adresse e-mail et votre mot de passe, ou avec
+Google, et les données décrites dans cette politique sont collectées,
+utilisées et partagées de la même manière. Se connecter avec Apple n'est pas
+proposé dans le navigateur ; les comptes créés avec Apple continuent
+d'utiliser l'application iPhone.
+
+- **Ce que votre navigateur conserve** : la copie de vos données que
+  l'application conserve sur un téléphone est conservée à la place dans le
+  stockage local de votre navigateur pour app.vertexstrengthlab.com, avec vos
+  choix de langue et d'apparence. Ce ne sont pas des cookies, et nous ne les
+  utilisons pas pour vous suivre. **La déconnexion supprime vos données de ce
+  navigateur**, tout comme la suppression de votre compte depuis celui-ci.
+  Sur un ordinateur partagé, déconnectez-vous quand vous avez terminé.
+- **Le bouton de connexion de Google** : la page d'accueil et les pages de
+  connexion et d'inscription chargent le script de connexion de Google depuis
+  accounts.google.com pour afficher le bouton Continuer avec Google. Ce
+  chargement communique votre adresse IP et des informations sur votre
+  navigateur à Google, qui peut aussi lire ses propres cookies dans votre
+  navigateur, que vous utilisiez le bouton ou non. Si vous continuez avec
+  Google, Google nous transmet les données indiquées sous « Se connecter avec
+  Google ».
+- **Hébergement** : les pages de l'application web sont servies par Vercel
+  (voir « Qui d'autre traite vos données »).
+- **Pas dans le navigateur** : les notifications et les widgets sont
+  réservés au téléphone, et l'application web n'utilise aucun cookie
+  d'analyse ou de publicité.
 
 ## Connecter votre propre application d'IA
 
